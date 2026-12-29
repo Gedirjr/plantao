@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a4d5c">
+<title>Plantão, teste</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><h1>Plantão</h1><p id="rede" role="status"></p></header>
+<main>
+<p class="aviso">Versão de teste. <strong>Use só dados inventados.</strong></p>
+<section id="entrar"><h2 id="titulo-senha">Senha</h2><p id="texto-senha"></p>
+<form id="f-senha"><label>Senha<input id="senha" type="password" autocomplete="off" required minlength="8"></label><label id="l-repete">Repita a senha<input id="repete" type="password" autocomplete="off"></label><button>Entrar</button></form></section>
+<section id="ficha" hidden><h2>Ficha de teste</h2>
+<form id="f-ficha"><label>Nome ou apelido<input name="nome" required autocomplete="off"></label><label>Delegacia<input name="local" autocomplete="off"></label><label>O que contaram<textarea name="relato" rows="3"></textarea></label><button>Guardar ficha</button></form>
+<h2>Fichas guardadas: <span id="total">0</span></h2><ul id="lista"></ul>
+<button id="enviar" class="claro" disabled>Testar o envio do arquivo cifrado</button></section>
+<p id="msg" role="status"></p>
+<section><h2>Resultado do teste</h2><ul id="resultado"></ul></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
